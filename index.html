@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TicTacToe TypeScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Tic Tac Toe</h1>
+
+    <div class="players">
+        <input id="playerX" placeholder="Nombre del jugador X">
+        <input id="playerO" placeholder="Nombre del jugador O">
+        <button id="startBtn">Empezar</button>
+    </div>
+
+    <h2 id="turnLabel">Turno: —</h2>
+
+    <div id="board" class="board"></div>
+
+    <!-- Winner box (hidden by default) -->
+    <div id="winnerBox" class="winner-box" role="dialog" aria-hidden="true">
+        <div class="winner-content">
+            <h3 id="winnerMessage">¡Ganador!</h3>
+            <div class="winner-actions">
+                <button id="closeWinner">Cerrar</button>
+                <button id="restartWinner">Reiniciar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
